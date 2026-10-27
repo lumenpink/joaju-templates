@@ -1,3 +1,5 @@
+//! Test ensuring CI workflow runs in the official gost-ci-cross container.
+
 #[test]
 fn test_ci_workflow_uses_gost_cross_container() {
     let ci_yaml =
