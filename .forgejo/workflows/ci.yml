@@ -1,4 +1,4 @@
-name: CI, Quality & Sovereign Release
+name: CI, Quality & Centralized Release
 
 on:
   push:
@@ -50,7 +50,7 @@ jobs:
           fi
 
   publish:
-    name: "Publish Sovereign Crate"
+    name: "Publish Centralized Crate"
     runs-on: ubuntu-latest
     container:
       image: gambi.2lp.in/lumen/gost-ci-cross:latest
