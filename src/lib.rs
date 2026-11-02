@@ -1,7 +1,10 @@
 //! # Joaju Templates
 //!
-//! Sovereign academic Typst templates, CSL citation styles, and bibliography assets in Rust.
+//! Canonical academic Typst templates, CSL citation styles, and bibliography assets in Rust.
 //! Embeds standard Brazilian academic styles (ABNT, UFSC) and international styles (Vancouver).
+
+/// Canonical SemVer version of the crate.
+pub const VERSION: &str = env!("CARGO_PKG_VERSION");
 
 pub static TEMPLATE_UFSC: &str = include_str!("../data/trabalho-ufsc.typ");
 pub static TEMPLATE_ABNT: &str = include_str!("../data/template.typ");
