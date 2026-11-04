@@ -1,6 +1,6 @@
 [package]
 name = "joaju-templates"
-version = "0.0.2-dev.25+20261102.cdfaada"
+version = "0.0.2-dev.26+20261104.0c2f1d0"
 edition = "2021"
 description = "Sovereign academic Typst templates, CSL citation styles, and bibliography assets in Rust"
 license = "Apache-2.0"
