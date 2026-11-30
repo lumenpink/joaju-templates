@@ -1,0 +1,14 @@
+{
+  "abstract": "Projeto joaju-templates governado conforme a norma técnica GOST.",
+  "schema_version": 1,
+  "site_type": "library",
+  "slug": "joaju-templates",
+  "summary": "Módulo joaju-templates do ecossistema Joaju",
+  "tagline": "Repositório joaju-templates",
+  "tags": [
+    "gost",
+    "rust",
+    "joaju"
+  ],
+  "title": "joaju-templates"
+}
